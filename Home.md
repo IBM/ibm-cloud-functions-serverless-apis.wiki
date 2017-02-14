@@ -2,7 +2,7 @@
 This wiki contains the getting started content posted to both [Bluemix](https://console.ng.bluemix.net/openwhisk/) and the [Accelerate developer advocacy](https://developer.ibm.com/accelerate/) site.
 
 ## Bluemix tile title and description
-**Build serverless REST APIs**
+**Build serverless REST API handlers**
 _Create actions that execute logic to execute in response to HTTP REST API calls._
 
 ## Accelerate intro
@@ -14,23 +14,24 @@ This project shows the power of serverless, event-driven architectures to execut
 One action is mapped to POST requests. It inserts the entity body into the data after parsing out cat name, gender, and description. A second action is mapped to PUT requests to update those fields for an existing cat in the database. A third action is mapped to GET requests that return individual cat data, or the complete list of cats. A fourth action deletes a given cat from the database.
 
 ## Accelerate flow and diagram
-1. The developer uploads and invokes the first action manually, this connects to Cloudant and inserts data.
-2. The data insert in turn fires an event called a trigger. This trigger is mapped to a second action by a rule.
-3. The second action executes in response to the event, inspects the data, and logs information to the console.
+1. The developer uploads and invokes the first action and then maps a route to it. When invoked, this connects to PostgreSQL and inserts POST data.
+2. The developer uploads and invokes the second action and then maps a route to it. When invoked, this connects to PostgreSQL and updates PUT data.
+3. The developer uploads and invokes the third action and then maps a route to it. When invoked, this connects to PostgreSQL and retrieves GET data.
+4. The developer uploads and invokes the third action and then maps a route to it. When invoked, this connects to PostgreSQL and deletes the data specified with DELETE.
 
 ## Accelerate components
 * OpenWhisk
-* Cloudant
+* Cloudant/PostgreSQL
 
 ## Accelerate technology
 * OpenWhisk
-* Cloudant
+* Cloudant/PostgreSQL
 
 ## Accelerate links
 * TBD
 
 ## Accelerate blog post
-Data Processing with Cloudant – Responding to database changes in an event-driven architecture
+Building Serverless REST APIs – Responding to HTTP calls in an event-driven architecture
 
 Computing has fundamentally changed as the Internet shifts away from human driven, request/response web applications. New cloud-native microservices are more and more likely to respond to machine or system initiated events than they are to human driven HTTP requests. This trends will continue as "things" outnumber humans on the Internet.
 
