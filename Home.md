@@ -40,7 +40,9 @@ The Node.js runtime on Bluemix provides a pre-built set of NPM modules. This dem
 Creating Serverless REST APIs with OpenWhisk
 Building Serverless REST APIs – Responding to HTTP calls in an event-driven architecture
 
-Computing has fundamentally changed as the Internet shifts away from human driven, request/response web applications. New cloud-native microservices are more and more likely to respond to machine or system initiated events than they are to human driven HTTP requests. This trends will continue as "things" outnumber humans on the Internet.
+Imagine that you're a mobile video game studio with three people on your team. You just realized an addictive new puzzle game that users can play with their friends. People love it. Then Apple features it on the App Store homepage. The social connections enabled by your gaming backend is overloaded. Score data overwhelms your database. The one-star reviews pour in.
 
-New computing models are emerging to address this trend, one of the most interesting is called "serverless." 
+But it doesn't have to be this way. If you had implemented your backend logic as individual functions deployed to a serverless platform like OpenWhisk, the platform could have autoscaled to match demand exactly. And you would have paid only for the resources consumed by the exact number of users that paid for your game.
+
+This is the promise of an event-driven, serverless architecture for new cloud-native applications such as those that support the microservices needed for mobile gaming backends. Check out the new OpenWhisk 101 project on building Serverless HTTP REST APIs and start dreaming about your next hit game, not its backend infrastructure.
 
