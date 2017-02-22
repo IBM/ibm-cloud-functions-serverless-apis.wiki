@@ -6,7 +6,7 @@ This wiki contains the getting started content posted to both [Bluemix](https://
 _Create actions that execute logic to execute in response to HTTP REST API calls._
 
 ## Accelerate intro
-A new programming model is emerging for cloud-native applications that enables developers to write code that responds to events, such as create, read, update, delete requests against a REST API. Platforms like OpenWhisk provide the runtime environment to manage the containers to run that code, and automate the complete create, start, stop, destroy lifecycle of the compute resources needed. This results in a better match between the cost of cloud resources consumed and business value earned.
+Serverless platforms like Apache OpenWhisk provide a runtime that scales automatically in response to demand, resulting in a better match between the cost of cloud resources consumed and business value earned. One of the key use cases for OpenWhisk is to map business logic functions to HTTP REST API calls to create, read, update, delete entities.
 
 ## Accelerate overview
 This project shows the power of serverless, event-driven architectures to execute code in response to HTTP REST API calls. It demonstrates four OpenWhisk actions, written in JavaScript that read and write data to a MySQL database. The use case demonstrates how actions can work with data services and execute logic in response to HTTP requests.
