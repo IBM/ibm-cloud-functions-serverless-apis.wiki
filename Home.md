@@ -30,7 +30,9 @@ The Node.js runtime on Bluemix provides a pre-built set of NPM modules. This dem
 * MySQL
 
 ## Accelerate links
-* TBD
+* [What makes serverless architectures so attractive?](https://developer.ibm.com/opentech/2016/09/06/what-makes-serverless-attractive/) - Serverless architectures are one of the hottest trends in cloud computing this year, and for good reason. There are several technical capabilities and business factors coming together to make this approach very compelling from both an application development and deployment cost perspective.
+
+* [Build a cloud native app with Apache OpenWhisk](https://developer.ibm.com/tv/build-a-cloud-native-app-with-apache-openwhisk/) - At this live coding event, Daniel Krook provides an overview of serverless architectures, introduces the OpenWhisk programming model, and then deploys an OpenWhisk application on IBM Bluemix, while you watch, step-by-step.
 
 ## Accelerate blog post
 Building Serverless REST APIs – Responding to HTTP calls in an event-driven architecture
