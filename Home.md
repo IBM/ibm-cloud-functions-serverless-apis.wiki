@@ -35,6 +35,7 @@ The Node.js runtime on Bluemix provides a pre-built set of NPM modules. This dem
 * [Build a cloud native app with Apache OpenWhisk](https://developer.ibm.com/tv/build-a-cloud-native-app-with-apache-openwhisk/) - At this live coding event, Daniel Krook provides an overview of serverless architectures, introduces the OpenWhisk programming model, and then deploys an OpenWhisk application on IBM Bluemix, while you watch, step-by-step.
 
 ## Accelerate blog post
+Creating Serverless REST APIs with OpenWhisk
 Building Serverless REST APIs – Responding to HTTP calls in an event-driven architecture
 
 Computing has fundamentally changed as the Internet shifts away from human driven, request/response web applications. New cloud-native microservices are more and more likely to respond to machine or system initiated events than they are to human driven HTTP requests. This trends will continue as "things" outnumber humans on the Internet.
