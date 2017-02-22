@@ -6,28 +6,30 @@ This wiki contains the getting started content posted to both [Bluemix](https://
 _Create actions that execute logic to execute in response to HTTP REST API calls._
 
 ## Accelerate intro
-Serverless platforms like Apache OpenWhisk provide a runtime that scales automatically in response to demand, resulting in a better match between the cost of cloud resources consumed and business value earned. One of the key use cases for OpenWhisk is to map business logic functions to HTTP REST API calls that create, read, update, delete entities.
+Serverless platforms like Apache OpenWhisk provide a runtime that scales automatically in response to demand, resulting in a better match between the cost of cloud resources consumed and business value gained. One of the key use cases for OpenWhisk is to map HTTP REST API calls to business logic functions that create, read, update, and delete entities.
 
 ## Accelerate overview
-This project shows the power of serverless, event-driven architectures to execute code in response to HTTP REST API calls. It demonstrates four OpenWhisk actions, written in JavaScript that read and write data to a MySQL database. The use case demonstrates how actions can work with data services and execute logic in response to HTTP requests.
+This project shows the power of serverless, event-driven architectures to execute code that scales automatically in response to demand from HTTP REST API calls. No resources are consumed until the API endpoints are called. When they are called, resources are provisioned to exactly match the current load.
 
-One action is mapped to POST requests. It inserts the entity body into the data after parsing out cat name, gender, and description. A second action is mapped to PUT requests to update those fields for an existing cat in the database. A third action is mapped to GET requests that return individual cat data, or the complete list of cats. A fourth action deletes a given cat from the database.
+It shows four OpenWhisk actions (written in JavaScript) that write and read data in a MySQL database. This demonstrates how actions can work with supporting data services and execute logic in response to HTTP requests.
 
-The Node.js runtime on Bluemix provides a pre-built set of NPM modules. This demo highlights how additional Node.js dependencies - such as the MySQL client - can be packaged in a ZIP file along with custom actions to provide a high level of extensibility.
+One action is mapped to HTTP POST requests. It inserts the supplied cat name and color parameters into the database. A second action is mapped to PUT requests to update those fields for an existing cat. A third action is mapped to GET requests that return specific cat data. A fourth action deletes a given cat data.
+
+The Node.js runtime on Bluemix provides a pre-built set of NPM modules. This demo also highlights how additional Node.js dependencies - such as the MySQL client - can be packaged in a ZIP file along with custom actions to provide a high level of extensibility.
 
 ## Accelerate flow and diagram
-1. The developer uploads and invokes the first action and then maps a route to it. When invoked, this connects to MySQL and inserts POST data.
-2. The developer uploads and invokes the second action and then maps a route to it. When invoked, this connects to MySQL and updates PUT data.
-3. The developer uploads and invokes the third action and then maps a route to it. When invoked, this connects to MySQL and retrieves GET data.
-4. The developer uploads and invokes the third action and then maps a route to it. When invoked, this connects to MySQL and deletes the data specified with DELETE.
+1. The developer uploads the first action and maps a route to it. When invoked with a POST request, this connects to MySQL and inserts cat data.
+2. The developer uploads the second action and maps a route to it. When invoked with a PUT request, this connects to MySQL and updates the cat data.
+3. The developer uploads the third action and maps a route to it. When invoked with a GET request, this connects to MySQL and retrieves the cat data.
+4. The developer uploads the fourth action and maps a route to it. When invoked with a DELETE request, this connects to MySQL and deletes the cat data.
 
 ## Accelerate components
 * OpenWhisk
-* MySQL
+* MySQL from Compose
 
 ## Accelerate technology
 * OpenWhisk
-* MySQL
+* MySQL from Compose
 
 ## Accelerate links
 * [What makes serverless architectures so attractive?](https://developer.ibm.com/opentech/2016/09/06/what-makes-serverless-attractive/) - Serverless architectures are one of the hottest trends in cloud computing this year, and for good reason. There are several technical capabilities and business factors coming together to make this approach very compelling from both an application development and deployment cost perspective.
