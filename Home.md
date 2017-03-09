@@ -37,11 +37,11 @@ The Node.js runtime on Bluemix provides a [built-in whitelist of NPM modules](ht
 * [Build a cloud native app with Apache OpenWhisk](https://developer.ibm.com/tv/build-a-cloud-native-app-with-apache-openwhisk/) - At this live coding event, Daniel Krook provides an overview of serverless architectures, introduces the OpenWhisk programming model, and then deploys an OpenWhisk application on IBM Bluemix, while you watch, step-by-step.
 
 ## Accelerate blog post
-Autoscale your HTTP REST APIs with OpenWhisk
+Autoscale your REST APIs with OpenWhisk
 
-Imagine that you're a mobile video game studio with three people on your team. You just realized an addictive new puzzle game that users can play with their friends. People love it. Then Apple features it on the App Store homepage. The social connections enabled by your gaming backend is overloaded. Score data overwhelms your database. The one-star reviews pour in.
+Imagine that your team is a mobile video game studio of three people. You just released an addictive new puzzle game that users can play with friends. People love it. Then Apple features it on the App Store. The social connections overload your backend services. Score data overwhelms your database. The one-star reviews pour in.
 
-But it doesn't have to be this way. If you had implemented your backend logic as individual functions deployed to a serverless platform like OpenWhisk, the platform could have autoscaled to match demand exactly. And you would have paid only for the resources consumed by the exact number of users that paid for your game.
+But it doesn't have to be this way. If you had implemented your backend logic as individual microservices deployed to a serverless platform like OpenWhisk, the system could have autoscaled to match demand exactly. And you would have paid only for the resources consumed in direct proportion to the number of users that paid for your game.
 
-This is the promise of an event-driven, serverless architecture for new cloud-native applications such as those that support the microservices needed for mobile gaming backends. Check out the new OpenWhisk 101 project on building Serverless HTTP REST APIs and start dreaming about your next hit game, not its backend infrastructure.
+This is the promise of an event-driven, serverless architecture for new cloud-native applications such as those that support the microservices needed for mobile gaming backends. Check out the new OpenWhisk demo on building Serverless HTTP REST APIs and start dreaming about building your next hit game, not worrying about its backend infrastructure.
 
