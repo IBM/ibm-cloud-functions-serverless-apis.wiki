@@ -24,8 +24,6 @@ The Node.js runtime on Bluemix provides a [built-in whitelist of NPM modules](ht
 4. The cat data is stored in the database. 
 5. This flow repeats for the GET, PUT, and DELETE requests to read, update, and delete cat data.
 
-7:03:41 PM: 4. the insert request is sent to the database 
-
 ## Accelerate components
 * OpenWhisk
 * MySQL from Compose
