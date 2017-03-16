@@ -18,10 +18,13 @@ One action is mapped to HTTP POST requests. It inserts the supplied cat name and
 The Node.js runtime on Bluemix provides a [built-in whitelist of NPM modules](https://github.com/openwhisk/openwhisk/blob/master/docs/reference.md#javascript-runtime-environments). This demo also highlights how additional Node.js dependencies - such as the MySQL client - can be packaged in a ZIP file with custom actions to provide a high level of extensibility.
 
 ## Accelerate flow and diagram
-1. The developer uploads the first action and maps a route to it. When invoked with a POST request, this connects to MySQL and inserts cat data.
-2. The developer uploads the second action and maps a route to it. When invoked with a PUT request, this connects to MySQL and updates the cat data.
-3. The developer uploads the third action and maps a route to it. When invoked with a GET request, this connects to MySQL and retrieves the cat data.
-4. The developer uploads the fourth action and maps a route to it. When invoked with a DELETE request, this connects to MySQL and deletes the cat data.
+1. The API client sends an HTTP POST request to the REST API.
+2. The API gateway receives the request and forwards it to an OpenWhisk action
+3. The OpenWhisk action extracts the request body parameters, and uses the NPM MySQL client to create an SQL INSERT.
+4. The cat data is stored in the database. 
+5. This flow repeats for the GET, PUT, and DELETE requests to read, update, and delete cat data.
+
+7:03:41 PM: 4. the insert request is sent to the database 
 
 ## Accelerate components
 * OpenWhisk
